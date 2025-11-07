@@ -1,0 +1,27 @@
+{
+    "name": "microservice-notification",
+    "version": "1.0.0",
+    "description": "Notification microservice - consumes Kafka topics and broadcasts via Azure SignalR",
+    "main": "dist/index.js",
+    "scripts": {
+        "start": "node dist/index.js",
+        "dev": "ts-node-dev --respawn --transpile-only src/index.ts",
+        "build": "tsc"
+    },
+    "dependencies": {
+        "express": "^4.18.2",
+        "dotenv": "^16.3.1",
+        "kafkajs": "^2.2.4",
+        "@microsoft/signalr": "^7.0.5",
+        "cors": "^2.8.5"
+    },
+    
+    "devDependencies": {
+        "typescript": "^5.1.6",
+        "ts-node": "^10.9.1",
+        "ts-node-dev": "^2.0.0",
+        "nodemon": "^3.0.1",
+        "@types/node": "^20.6.2",
+        "@types/express": "^4.17.21"
+    }
+}
